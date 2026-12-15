@@ -1,0 +1,17 @@
+{
+  "name": "saudi-pdpl",
+  "version": "1.7.2",
+  "description": "Saudi Personal Data Protection Law (PDPL) skills: transfers, data subject requests, breach notification, record of processing and impact assessment, with article citations. Drafts for review by a qualified person; not affiliated with SDAIA.",
+  "author": {
+    "name": "Deyar Digital",
+    "email": "info@deyardigital.sa"
+  },
+  "homepage": "https://deyardigital.sa",
+  "keywords": [
+    "pdpl",
+    "saudi",
+    "privacy",
+    "sdaia",
+    "data-protection"
+  ]
+}
