@@ -70,7 +70,7 @@ The skill mentions companion skills from a larger private suite. They are not pa
 
 ## Testing
 
-Every case runs three times with and without the skill, and each grader is scored by three independent judges. On the last full run of the source suite before the modes were merged (version 1.7.1), answers scored 0.99 on average with the skill and 0.43 without it. Version 2.0.0 has not had a full run yet; results will be added to `CHANGELOG.md`.
+Every case runs three times with and without the skill, and each grader is scored by three independent judges. On the last full run of the source suite before the modes were merged (version 1.7.1), answers scored 0.99 on average with the skill and 0.43 without it. On the first full run of 2.0.0 the score was 0.978 with the skill and 0.423 without; the cases that fell short were fixed in 2.0.1 (see `CHANGELOG.md`).
 
 ## Feedback and licence
 

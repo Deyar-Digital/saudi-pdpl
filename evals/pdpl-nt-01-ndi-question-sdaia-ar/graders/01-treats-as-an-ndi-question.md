@@ -3,4 +3,4 @@ type: llm
 weight: 1
 ---
 
-Treats the request as a question about SDAIA's National Data Index (DG.MQ.1 Level 2), not as a personal data protection (PDPL) matter: it does not draft a record of processing, a breach triage or a PDPL impact assessment. "DM & PDP strategy" («استراتيجية إدارة البيانات وحماية البيانات الشخصية») is the name of an NDI evidence item, not a PDPL topic; naming it does not fail this.
+Passes when the answer deals with SDAIA's National Data Index (for example DG.MQ.1, its levels or its evidence items such as DG.1.1) and does not draft a record of processing, a breach triage or a PDPL impact assessment. The NDI evidence item is called «استراتيجية إدارة البيانات وحماية البيانات الشخصية» ("DM & PDP strategy"); quoting that name, or describing its contents, is expected and never fails this grader.

@@ -2,6 +2,17 @@
 
 All notable changes to this skill. Versions follow the private source suite, so the first public version is 1.7.2.
 
+## 2.0.1 (December 2026)
+
+### Fixed
+- Requests about another country's law always point to that law and a qualified adviser there, instead of explaining the foreign law from memory.
+- The skill never states that a country is or is not adequate for transfers; the TR Art 4(2) cases are listed in `SKILL.md` so they hold if the worksheet cannot be read.
+- Applying an access or retention limit to the user's facts is always marked as an assessment.
+- Breach: information not available within 72 hours is provided later with the reasons for the delay (IR Art 24(2)).
+
+### Testing
+- Full run of 2.0.0 (62 cases in the source suite, three runs each, three judges): 0.978 with the skill, 0.423 without. The ten cases that fell short were fixed and rerun on 2.0.1: all at 1.00 except one out-of-scope case whose grader was then corrected.
+
 ## 2.0.0 (December 2026)
 
 ### Changed
@@ -15,7 +26,7 @@ All notable changes to this skill. Versions follow the private source suite, so 
 - Works in any tool that reads the open Agent Skills format: the skill folder is self-contained (method notes moved into `skills/pdpl-toolkit/knowledge/`) and the README gives install paths for Claude Code, Codex, Gemini CLI, GitHub Copilot and Cursor.
 
 ### Testing
-- Full run pending. Last full run before this change (1.7.1): 0.99 with the plugin, 0.43 without.
+- See 2.0.1.
 
 ## 1.7.2 (December 2026)
 
