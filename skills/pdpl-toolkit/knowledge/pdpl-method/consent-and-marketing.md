@@ -28,7 +28,9 @@ Required when processing sensitive data, credit data, or making decisions based 
 
 For data subjects who fully or partially lack legal capacity (for example minors), the legal guardian exercises the rights and gives consent in the data subject's best interests; verify the guardianship; the consent must not harm the data subject; the data subject can exercise their own rights on reaching capacity (IR.13(1)–(3)).
 
-## Marketing (LAW.26, IR.29)
+## Advertising, awareness and marketing (LAW.25, LAW.26, IR.28, IR.29)
 
 - Personal data other than sensitive data may be used for marketing only if collected directly from the data subject and with their consent (LAW.26).
+- Advertising or awareness material sent through personal means of communication (post, email, SMS): the Law requires the recipient's prior consent and a clear way to stop, with no exception except awareness material sent by public entities (LAW.25). The Regulation requires consent "in case of the absence of a prior interaction" with the recipient (IR.28(1)), which reads narrower than the Law. Give both, work on the Law (higher rank): do not treat an existing customer relationship as replacing consent.
+- On request, stop sending advertising or awareness material **immediately** and **free of charge**; the way to stop must be as simple as giving consent; name the sender; keep evidence of consent (IR.28(3)(a)–(e)).
 - Direct marketing: obtain consent under IR.11 first; give an easy way to stop receiving material, as simple as giving consent; identify the sender clearly; stop sending without undue delay when consent is withdrawn (IR.29(1)–(3)). Other laws such as the telecommunications law also apply (IR.29(1)).

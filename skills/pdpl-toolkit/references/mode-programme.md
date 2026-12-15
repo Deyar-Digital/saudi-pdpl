@@ -24,8 +24,3 @@ Paths: `references/...` are this skill's references folder; `knowledge/` is insi
 
 **"What does the PDPL say about…"** Find the article with `references/sources.md` and `knowledge/pdpl-method/law-ir-crosswalk.md`, quote or paraphrase it from the official text with its citation, and say when the texts are silent.
 
-## Fit with the GRC suite
-
-- A flow left unprotected by choice is an exception in `grc-compliance:exception-register` (companion plugin, not in this release).
-- Processor contract clauses (IR.17) go to `ksa-legal:ksa-dpa-review` (companion plugin, not in this release) when installed; whenever a party is a processor, list the IR.17(1) points from `knowledge/pdpl-method/processors-and-transfers.md` ("Processors") and the IR.17(2)–(4) duties; never just name the article.
-- Where the entity runs a GRC platform, the data-flow model and records can live there; the rules here stay the same.

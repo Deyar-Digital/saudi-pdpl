@@ -1,6 +1,6 @@
 # Law to regulation crosswalk (LAW → IR / TFR)
 
-Sources: Personal Data Protection Law (LAW), M/19 of 9/2/1443H as amended by M/148 of 5/9/1444H, Arts. 1–43; Implementing Regulation of the PDPL (IR), PDF of July 2025, Arts. 1–38; Regulation on Personal Data Transfer outside the Kingdom (TFR), version 2.0, August 2024, Arts. 1–9; Rules Governing the National Register of Controllers (NRC), PDF of July 2024. Official texts are not bundled; see `knowledge/SOURCES.md` for SDAIA's links.
+Sources: Personal Data Protection Law (LAW), M/19 of 9/2/1443H as amended by M/148 of 5/9/1444H, Arts. 1–43; Implementing Regulation of the PDPL (IR), PDF of July 2025, Arts. 1–38; Regulation on Personal Data Transfer outside the Kingdom (TFR), version 2.0, August 2024, Arts. 1–9; Rules Governing the National Register of Controllers (NRC), PDF of July 2024. Official texts of the Law and its two regulations are in `knowledge/official-texts/`; guidelines: `knowledge/SOURCES.md`.
 
 Built from the official texts by this plugin (December 2026). Not SDAIA's text and not an official table: SDAIA publishes no crosswalk. The Law's articles have no headings; the subject labels below are labels written for this plugin (see `pdpl-basics.md`). IR and TFR titles are the instruments' own.
 

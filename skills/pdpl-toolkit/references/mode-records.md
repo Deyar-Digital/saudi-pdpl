@@ -61,8 +61,3 @@ Read `references/records-output-template.md` before writing any entry and follow
 - Never state that a transfer outside the Kingdom is lawful; record it and flag it for follow-up.
 - Never write "impact assessment: not indicated" without checking the draft Art. 25 triggers (large-scale processing, children's data at any scale, emerging technologies) and adding the "Pending draft (not in force)" note when one applies.
 
-## Fit with the GRC suite
-
-- Entity context (public entity or not, sector regulators, bilingual output) comes from the user; ask for it if the request does not give it.
-- Data-flow model: when the data-flow model (programme mode: data assets and lifecycle flows) exists for the entity, draw the entry from it and never keep a separate copy that can drift; when it does not, offer to build it after the first entry. Transfers flagged in "Transfers to follow up" go to transfers mode for the route decision. DPIA triggers go to impact assessment mode.
-- Not covered in this mode: cross-border transfer routes (transfers mode), data-subject requests (requests mode), DPO decision, privacy policy, destruction and registration (programme mode).

@@ -2,6 +2,22 @@
 
 All notable changes to this skill. Versions follow the private source suite, so the first public version is 1.7.2.
 
+## 2.0.3 (December 2026)
+
+### Added
+- The official texts of the Law, the Implementing Regulation and the Transfer Regulation, in English and Arabic, in `skills/pdpl-toolkit/knowledge/official-texts/` (converted from SDAIA's PDFs; the PDFs prevail). The skill now quotes from them. SDAIA's guidelines stay as links.
+
+### Fixed
+- Withdrawing consent: processing that relies on consent stops without undue delay (IR Art 12(3)), separately from the rules for stopping messages.
+- Transfers: the English and Arabic texts differ on sensitive data in the limited-transfer case (TR Art 4(2)(b)); both readings are given and the Arabic one used. The research case (4(2)(e)) excludes sensitive data under both routes.
+- The Arabic text of LAW Art 29(3) covers an infectious disease; both readings are given.
+- Advertising and awareness messages: the Law requires prior consent with no prior-interaction exception (LAW Art 25, against IR Art 28(1)); sending stops immediately and free of charge on request (IR Art 28(3)).
+- Sector breach duties: insurers now fall under the Insurance Authority; media rules never delay the notice to data subjects.
+
+### Changed
+- Each obligation is tagged as binding text, SDAIA guidance, method, or texts silent.
+- References to companion tools that are not in this release were removed.
+
 ## 2.0.1 (December 2026)
 
 ### Fixed

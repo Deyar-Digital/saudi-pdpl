@@ -32,7 +32,7 @@ If no purpose fits, stop: the transfer should not go ahead on the current facts.
 
 ## Part C: Conditions (LAW.29(2)) and the extreme-necessity case (LAW.29(3))
 
-First check LAW.29(3): extreme necessity to preserve the data subject's life or vital interests, or to prevent, examine or treat disease. If it applies, paragraph (2) does not, and Parts C–D fall away; record the evidence of necessity, still check TR.7(1)(b) in Part E (sensitive data sent continuously or widely, such as health data for treatment), and keep Part F. Do not stretch it to routine healthcare administration.
+First check LAW.29(3): extreme necessity to preserve the data subject's life or vital interests, or to prevent, examine or treat disease. The Arabic edition reads «الوقاية من عدوى مرضية أو فحصها أو معالجتها» (an infectious disease), narrower than the English "disease": give both readings and work on the Arabic one. If it applies, paragraph (2) does not, and Parts C–D fall away; record the evidence of necessity, still check TR.7(1)(b) in Part E (sensitive data sent continuously or widely, such as health data for treatment), and keep Part F. Do not stretch it to routine healthcare administration.
 
 Otherwise test each condition:
 
@@ -51,12 +51,12 @@ Used only when C2 or C3 (or both) is not met. Name the case **before** the safeg
 | Case | When it applies | Safeguard the case requires | Sensitive data? |
 |---|---|---|---|
 | D-a | Between public bodies, to implement an agreement the Kingdom is party to or to serve its interests | Standard data-protection provisions in the agreement or memorandum | Not excluded by the text |
-| D-b | Non-recurring or for a limited period, and a limited number of data subjects | Standard contractual clauses, or the recipient holds an accreditation certificate from a licensed body | **Treat as excluded** (see note) |
+| D-b | Non-recurring or for a limited period, and a limited number of data subjects | Standard contractual clauses, or the recipient holds an accreditation certificate from a licensed body | **Editions differ** (see note); work on: excluded |
 | D-c | Necessary for central operations, and the controller is part of a multinational group | Binding common rules or standard contractual clauses; or the recipient holds an accreditation certificate | Not excluded by the text |
 | D-d | To provide a service or benefit directly to the data subject without violating their expectations or interests | The recipient holds an accreditation certificate | **Excluded** |
-| D-e | Necessary for scientific research and studies, limited to the minimum data | Standard contractual clauses or a recipient with an accreditation certificate | **Treat as excluded** (see note) |
+| D-e | Necessary for scientific research and studies, limited to the minimum data | Standard contractual clauses or a recipient with an accreditation certificate | **Excluded** under both routes |
 
-Note on D-b and D-e: in both editions the condition that the data is not sensitive follows the certificate alternative, and the text does not make clear whether it also limits the standard contractual clauses route. Treat sensitive data as excluded from the whole case (the cautious reading), say the wording is ambiguous, and leave it to the qualified reviewer.
+Note on D-b: the English edition ties "the data is not sensitive" to the certificate alternative only ("Alternatively, if … an approval certificate … and the data is not sensitive"), so sensitive data could pass with standard contractual clauses. The Arabic edition places «وألا تكون تلك البيانات بيانات حساسة» after both alternatives, which excludes sensitive data from the whole case. Give both readings and work on the Arabic one (excluded). D-e: both editions place the condition after both routes and say the data must not be sensitive; sensitive data cannot use D-e.
 
 Safeguards must ensure compliance with the Law and protect data subjects' rights, including the right to complain and seek compensation (TR.4(3)). SDAIA may review the safeguards (TR.4(4)). Standard contractual clauses: choose the template (controller to controller, controller to processor, processor to processor, processor to controller) and fill the appendices only; the clause text cannot be changed.
 

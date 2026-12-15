@@ -13,7 +13,7 @@ Written for this plugin from the texts above; not SDAIA's text. Response wording
 | To request correction, completion or update | الحق في طلب تصحيح البيانات الشخصية | LAW.4(4), LAW.17 | IR.7, IR.22 |
 | To request destruction when the data is no longer needed by them | الحق في طلب إتلاف البيانات الشخصية | LAW.4(5), LAW.18 | IR.8 |
 | To withdraw consent at any time | العدول عن الموافقة | LAW.5(2) | IR.12 |
-| To stop direct marketing | (no separate heading; IR.29) | LAW.26 | IR.29(1)(b), (3) |
+| To stop advertising, awareness or marketing material (a controller duty, not a LAW.4 right) | (no separate heading; IR.28, IR.29) | LAW.25, LAW.26 | IR.28(3), IR.29(1)(b), (3) |
 
 The Law and Regulation give no general right to object and no right to data portability as such. A request framed in those terms (often copied from a GDPR template) is answered under the nearest Saudi right: a copy (IR.6), destruction (IR.8), withdrawal of consent (IR.12) or stopping marketing (IR.29). Say which one was applied.
 
@@ -25,7 +25,7 @@ Restriction is a Saudi right in one case only: while the data subject contests a
 - Extension: at most **30 more days**, only where carrying out the request needs disproportionate effort or the controller has received multiple requests from the same data subject, and only if the data subject is told **in advance** of the extension and its reasons.
 - The texts do not say whether the day of receipt counts. Plan to the earlier reading (day of receipt is day 1) and state both dates.
 - The clock starts on receipt by any channel the controller provides (IR.10), including an oral request to staff (IR.3(1)(d)). IR.3(1)(c) requires verifying identity before executing the request but does not say whether the check pauses the clock. *Assessment:* treat the clock as running, ask for identity proof at once and record when it arrived.
-- Withdrawal of consent and stopping marketing have their own standard: stop **without undue delay** (IR.12(3), IR.29(3)). Do not use the 30 days as a reason to keep processing or sending.
+- Withdrawal of consent and stopping marketing have their own standard: stop **without undue delay** (IR.12(3), IR.29(3)), and advertising or awareness material **immediately** (IR.28(3)(c)). Do not use the 30 days as a reason to keep processing or sending.
 
 ## English and Arabic differ in IR.3
 
@@ -80,7 +80,7 @@ Give both readings when either point decides the answer, work on the more cautio
 
 - Stop processing that relies on consent without undue delay; earlier processing stays lawful; processing on another basis continues (IR.12(3), (5)). Say which processing stops and which continues, and on which basis.
 - Ask recipients to destroy the data (IR.12(4)).
-- Direct marketing stops without undue delay (IR.29(3)).
+- Advertising or awareness material stops **immediately** and free of charge on request (IR.28(3)(c)–(d)); direct marketing stops without undue delay when consent is withdrawn (IR.29(3)). Where both apply, use the stricter: immediately. Stopping marketing is a controller duty under IR.28 and IR.29, not one of the LAW.4 rights.
 
 ## Refusal (IR.3(2))
 

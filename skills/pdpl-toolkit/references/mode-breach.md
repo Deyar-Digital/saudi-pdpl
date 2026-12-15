@@ -62,9 +62,3 @@ Read `references/breach-output-template.md` before writing the answer and follow
 - Never invent a deadline or an SDAIA form field. Never say a regulator will or will not penalise; do not estimate fines.
 - Do not ask for or repeat the breached personal data.
 
-## Fit with the GRC suite
-
-- Entity context (public entity or not, sector regulators, bilingual output) comes from the user; ask for it if the request does not give it.
-- Sector duties: read `knowledge/pdpl-method/sector-deadlines.md` at method step 3 and put every applicable duty in the Deadline section, ordered by earliest deadline; tell the user to confirm each in the regulator's official text. After notification, every breach goes to `grc-capa:capa` (companion plugin, not in this release) (and `grc-capa:post-incident-review` (companion plugin, not in this release) for a significant one); the cybersecurity side of the incident goes to `sec-defense:incident-response-playbooks` (companion plugin, not in this release).
-- Polishing the wording of letters to individuals and replies to SDAIA follow-up questions: `ksa-legal:ksa-legal-response` (companion plugin, not in this release) when installed; this mode keeps the harm test, deadlines and the SDAIA notice.
-- Not covered in this mode: cross-border transfer routes (transfers mode), data-subject requests (requests mode), DPO decision, privacy policy, destruction and registration (programme mode).

@@ -6,7 +6,7 @@ Confirm each duty in the regulator's official text; the summaries below are for 
 
 | Entity type (from the entity profile) | Duty | Deadline | Source to quote |
 |---|---|---|---|
-| SAMA member organisation (bank, insurer, finance company, payments) | Inform SAMA IT Risk Supervision of a medium or high cybersecurity incident | **Immediately** | SAMA CSF 3.3.15(5) |
+| SAMA member organisation (bank, finance company, payments; insurers: supervision has moved to the Insurance Authority, so check its current rules `[VERIFY]`) | Inform SAMA IT Risk Supervision of a medium or high cybersecurity incident | **Immediately** | SAMA CSF 3.3.15(5) |
 | SAMA member | No-objection from SAMA before any media interaction about the incident | Before any media contact | SAMA CSF 3.3.15(6) |
 | SAMA member | Formal incident report after operations resume | After resumption | SAMA CSF 3.3.15(7) |
 | CMA-authorised capital market institution | Report to NCA and to CMA's information security function on occurrence or detection | **Immediately** (per the Arabic text; the English text is garbled) | CMA CSG 4.3.7 |
@@ -19,6 +19,6 @@ Rules:
 
 - The 72-hour SDAIA clock runs from the **controller's** awareness (IR 24(1)). Record separately when the processor knew and when it told the controller. Use the controller's awareness as the deadline basis, and add as an *Assessment* that SDAIA could treat the processor's earlier knowledge as the controller's (the processor acts on its behalf): file as early as possible and explain the processor's delay in the notice. Seek qualified review on this point.
 - When a sector deadline is "immediately", put it first in the immediate-actions list, even before the harm assessment is finished.
-- Media contact rules (SAMA, CMA) also restrict the data-subject notice if it will be public: flag the conflict and coordinate before publishing.
+- Media contact rules (SAMA, CMA) concern public statements only. They never delay the notice to data subjects, which goes without undue delay (IR.24(5)); send it directly to the people affected and handle any public statement separately.
 - If the entity profile does not say which regulators apply, ask; do not assume none. If the user rules out follow-up questions, state the assumption made (e.g. "treated as SAMA-supervised because…").
-- The SAMA CSF is bundled in English only; in Arabic answers quote it in English and give an Arabic summary.
+- The SAMA CSF text is available in English only; in Arabic answers quote it in English and give an Arabic summary.

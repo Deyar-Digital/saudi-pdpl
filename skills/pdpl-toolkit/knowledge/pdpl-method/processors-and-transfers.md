@@ -31,6 +31,6 @@ This skill records transfers and flags them; it does not decide whether a transf
 3. **Exemptions with safeguards** (TFR.4): where the adequacy or minimum-data conditions are exempted, appropriate safeguards are needed: standard contractual clauses, binding common rules or an accreditation certificate, depending on the case.
 4. **Onward transfers** remain subject to the Law (TFR.5).
 5. **Transfer risk assessment** before the transfer when relying on TFR.4, or when sensitive data is transferred continuously or on a wide scale (TFR.7(1)).
-6. **Extreme necessity**: the LAW.29(2) conditions do not apply where the transfer is needed to save the data subject's life or protect their vital interests, or for the prevention, examination or treatment of disease (LAW.29(3)).
+6. **Extreme necessity**: the LAW.29(2) conditions do not apply where the transfer is needed to save the data subject's life or protect their vital interests, or for the prevention, examination or treatment of disease (LAW.29(3)); the Arabic edition says an infectious disease («عدوى مرضية»), the narrower reading to work on.
 
 Output a "Transfers to follow up" list: recipient, country, data categories, purpose claimed, mechanism claimed (if any), and which of points 1–5 are unverified.

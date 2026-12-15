@@ -1,4 +1,4 @@
-Saudi PDPL skills for Claude
+Saudi PDPL skills for AI agents
 Copyright (c) 2026 Deyar Digital (ديار الرقمية)
 
 Licensed under the Creative Commons Attribution 4.0 International licence (CC BY 4.0).
@@ -9,6 +9,12 @@ Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 Parts of knowledge/pdpl-method/, of three skills and of the eval cases are adapted from
 GoavaTech/ndi-pdpl-skills v0.1.2, (c) 2026 Goava, CC BY 4.0; see
 knowledge/ATTRIBUTION-ndi-pdpl.md.
+
+skills/pdpl-toolkit/knowledge/official-texts/ holds the official texts of the Personal
+Data Protection Law and its Implementing Regulation and Transfer Regulation, issued and
+published by the Saudi Data and AI Authority (SDAIA). They are not covered by this
+licence. Laws and regulations are not protected works under Article 4 of the Saudi
+Copyright Law; they are reproduced for reference and the PDFs published by SDAIA prevail.
 
 Not covered by this licence: the Personal Data Protection Law, its Implementing Regulation,
 the Transfer Regulation and SDAIA's guidelines, which belong to their issuers and are not

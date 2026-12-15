@@ -61,7 +61,8 @@ State the facts that change the answer: public or private entity, the kind of da
 
 - `skills/pdpl-toolkit/`: the skill; each mode has its own file under `references/`, and the method notes are under `knowledge/`.
 - `skills/pdpl-toolkit/knowledge/pdpl-method/`: the method notes the skills read, including a Law-to-regulation crosswalk, catalogues of measures and risks, the transfer worksheet and the data subject request guide.
-- `skills/pdpl-toolkit/knowledge/SOURCES.md`: links to SDAIA's official texts. The texts themselves are not included; check the official text before relying on a requirement.
+- `skills/pdpl-toolkit/knowledge/official-texts/`: the Law, the Implementing Regulation and the Transfer Regulation in English and Arabic, converted from SDAIA's PDFs (the PDFs prevail).
+- `skills/pdpl-toolkit/knowledge/SOURCES.md`: links to SDAIA's official PDFs and guidelines. The guidelines are not included.
 - `AGENTS.md`: instructions for agent tools that read it.
 - `evals/`: 43 behaviour cases, including data subject requests, transfers, sector breaches and documents that carry hidden instructions.
 - `scripts/check_release.py`: maintenance checks (source dates, links, file references, eval format).

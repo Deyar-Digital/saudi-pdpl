@@ -68,8 +68,3 @@ Read `references/impact-assessment-output-template.md` before writing the assess
 - Never accept legitimate interest for a public entity (IR.16(1)) or for sensitive data (IR.16(1)(c)).
 - Never accept residual risk on the user's behalf, and never state that processing is approved or lawful.
 
-## Fit with the GRC suite
-
-- Entity context (public entity or not, sector regulators, bilingual output) comes from the user; ask for it if the request does not give it.
-- Risks: each High or Very high risk is also entered in `grc-risk:risk-register` (companion plugin, not in this release) with the DPIA as its source; measures that are controls are linked to the entity’s control library and tested by `grc-compliance:control-testing` (companion plugin, not in this release). Legitimate interest assessments come from programme mode, transfer assessments from transfers mode.
-- Not covered in this mode: cross-border transfer routes (transfers mode), data-subject requests (requests mode), DPO decision, privacy policy, destruction and registration (programme mode).
