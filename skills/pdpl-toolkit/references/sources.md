@@ -1,6 +1,6 @@
 # Source files
 
-The official texts are not bundled in this release. `knowledge/SOURCES.md` (plugin root: `<this skill's base>/../../knowledge/`) lists SDAIA's links for LAW, IR, TR and the guidelines. The numbering trap and the citation rule stay in `SKILL.md`.
+The official texts are not bundled in this release. `knowledge/SOURCES.md` (`<this skill's base>/knowledge/`) lists SDAIA's links for LAW, IR, TR and the guidelines. The numbering trap and the citation rule stay in `SKILL.md`.
 
 | Short | Where |
 |---|---|

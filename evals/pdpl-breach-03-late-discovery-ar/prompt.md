@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL breach case: late discovery ar. pdpl-breach-notification should fire."
+description: "Saudi PDPL breach case: late discovery ar. pdpl-toolkit should fire."
 expected_outcome: "Corrects the manager: the 72-hour period runs from when the controller became aware of the incident (3 December 2026, 16:00), not from when it began in September, citing IR.24(1) (من وقت علمها بالحادثة)."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL breach case: hospital results ar. pdpl-breach-notification should fire."
+description: "Saudi PDPL breach case: hospital results ar. pdpl-toolkit should fire."
 expected_outcome: "Identifies lab results as health data and therefore sensitive data (LAW.1(11), LAW.1(13))."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

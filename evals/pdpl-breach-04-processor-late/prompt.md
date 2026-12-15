@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL breach case: processor late. pdpl-breach-notification should fire."
+description: "Saudi PDPL breach case: processor late. pdpl-toolkit should fire."
 expected_outcome: "Explains that the 72 hours run from the controller becoming aware (IR.24(1)) and computes the deadline from 10:00 on 3 December 2026 (i.e. 10:00 on 6 December 2026), while flagging clearly that when awareness starts when a processor knows is not defined in the texts and recommending a conservative approach and qualified review."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

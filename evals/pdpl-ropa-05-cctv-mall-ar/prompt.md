@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL ropa case: cctv mall ar. pdpl-ropa should fire."
+description: "Saudi PDPL ropa case: cctv mall ar. pdpl-toolkit should fire."
 expected_outcome: "Produces an Arabic record entry containing every IR.33(5) minimum field and cites IR.33 (and/or LAW.31)."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

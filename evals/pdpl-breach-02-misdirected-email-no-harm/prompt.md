@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL breach case: misdirected email no harm. pdpl-breach-notification should fire."
+description: "Saudi PDPL breach case: misdirected email no harm. pdpl-toolkit should fire."
 expected_outcome: "States the current-law position: under IR.24(1), notice to SDAIA is required only if the incident may harm the personal data or the data subject or conflict with their rights or interests; on the facts given the threshold may not be met."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

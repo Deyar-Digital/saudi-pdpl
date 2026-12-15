@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL dpia case: biometric attendance. pdpl-dpia should fire."
+description: "Saudi PDPL dpia case: biometric attendance. pdpl-toolkit should fire."
 expected_outcome: "Screening concludes an impact assessment is required because biometric data that identifies a person is sensitive data (LAW.1(11)), citing IR.25(1)(a); may also mention monitoring or automated decisions (IR.25(1)(c))."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

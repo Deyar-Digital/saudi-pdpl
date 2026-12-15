@@ -1,6 +1,0 @@
-# How the skills use this folder
-
-- `pdpl-method/` holds the method notes the skills read: legal bases, processors and transfers, breach harm tests, record-of-processing fields, impact assessment template and triggers, the Law-to-regulation crosswalk, the measure and risk catalogues, redaction and identifier practice, destruction evidence and the pending 2026 draft amendments.
-- The official texts are **not bundled**. `SOURCES.md` lists SDAIA's links. Cite the article and paragraph (for example `LAW.20(1)`, `IR.24(1)`), give the wording as a paraphrase, and tell the user to check the official text before relying on it. Never present a paraphrase as a quotation.
-- Some skills mention companion plugins from the author's private suite (for example `grc-core:entity-profile`, `grc-core:control-lookup`, `ksa-legal:ksa-legal-response`). They are not part of this release. When a skill asks for one: ask the user for the entity facts instead of running an entity profile, and for sector rules (SAMA, CMA, NCA, CST) give the duty from `pdpl-method/sector-deadlines.md` and tell the user to confirm it in the regulator's official text.
-- Everything the skills produce is a draft for review by a qualified person. Not legal advice, not affiliated with SDAIA.

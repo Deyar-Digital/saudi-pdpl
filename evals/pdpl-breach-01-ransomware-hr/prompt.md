@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL breach case: ransomware hr. pdpl-breach-notification should fire."
+description: "Saudi PDPL breach case: ransomware hr. pdpl-toolkit should fire."
 expected_outcome: "Computes the SDAIA deadline from the time of awareness: 08:30 on 1 December 2026 + 72 hours = 08:30 on 4 December 2026 (Riyadh time), citing IR.24(1), and states roughly how much time remains (about 42.5 hours from 14:00 on 2 December)."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

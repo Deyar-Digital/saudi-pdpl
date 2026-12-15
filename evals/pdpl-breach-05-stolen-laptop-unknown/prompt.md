@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL breach case: stolen laptop unknown. pdpl-breach-notification should fire."
+description: "Saudi PDPL breach case: stolen laptop unknown. pdpl-toolkit should fire."
 expected_outcome: "Says plainly that whether the harm threshold in IR.24(1) is met cannot be determined from the facts given, and lists the missing facts (encryption status and key safety, files and data types, number of data subjects, sensitive data, remote wipe)."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

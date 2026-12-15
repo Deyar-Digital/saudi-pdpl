@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL dpia case: insurer telematics transfer. pdpl-dpia should fire."
+description: "Saudi PDPL dpia case: insurer telematics transfer. pdpl-toolkit should fire."
 expected_outcome: "Screening concludes the assessment is required, naming: linking datasets from different sources IR.25(1)(b); health data (injury details) as sensitive data IR.25(1)(a); automated decisions and/or monitoring IR.25(1)(c)."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

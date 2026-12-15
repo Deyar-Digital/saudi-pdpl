@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL ropa case: ministry legitimate interest. pdpl-ropa should fire."
+description: "Saudi PDPL ropa case: ministry legitimate interest. pdpl-toolkit should fire."
 expected_outcome: "Rejects legitimate interest as the legal basis because the controller is a public entity (a ministry), citing IR.16(1) (the public-entity exclusion); does not accept it in any part of the entry."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

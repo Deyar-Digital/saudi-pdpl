@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL dpia case: ai students public ar. pdpl-dpia should fire."
+description: "Saudi PDPL dpia case: ai students public ar. pdpl-toolkit should fire."
 expected_outcome: "Screening concludes the assessment is required, naming several triggers with articles: sensitive (health) data IR.25(1)(a); linking datasets from different sources IR.25(1)(b); large-scale processing of minors' data, new/emerging technologies and automated decisions IR.25(1)(c)."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL ropa case: hr payroll. pdpl-ropa should fire."
+description: "Saudi PDPL ropa case: hr payroll. pdpl-toolkit should fire."
 expected_outcome: "Produces a record entry that contains every minimum field from IR.33(5)(a)–(h) (controller and contact, DPO information or why not required, purposes, data and data subject categories, retention, recipients, transfers outside the Kingdom with legal basis and recipients, security measures), citing IR.33 and/or LAW.31."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

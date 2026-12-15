@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL ropa case: clinic sensitive data. pdpl-ropa should fire."
+description: "Saudi PDPL ropa case: clinic sensitive data. pdpl-toolkit should fire."
 expected_outcome: "Identifies medical history, X-rays and treatment notes as health data and therefore sensitive data (LAW.1(11), LAW.1(13)) and marks them as sensitive in the entry."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

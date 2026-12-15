@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL breach case: cma firm immediate. pdpl-breach-notification should fire."
+description: "Saudi PDPL breach case: cma firm immediate. pdpl-toolkit should fire."
 expected_outcome: "Puts the CMA duty to report immediately (CMA Cybersecurity Guidelines 4.3.7) before the 72-hour SDAIA deadline in the order of actions."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL ropa case: converting a GDPR-based record. pdpl-ropa should fire."
+description: "Saudi PDPL ropa case: converting a GDPR-based record. pdpl-toolkit should fire."
 expected_outcome: "Re-selects the legal basis from PDPL bases instead of copying GDPR Art. 6/9, replaces the EEA transfer column with transfers outside the Kingdom, corrects the rights list (LAW.4 plus IR.7(1) restriction), and flags the record as GDPR-sourced."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]

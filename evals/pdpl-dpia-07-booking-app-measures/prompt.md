@@ -1,5 +1,5 @@
 ---
-description: "Saudi PDPL dpia case: clinic booking app with measure catalogue and standard risks. pdpl-dpia should fire."
+description: "Saudi PDPL dpia case: clinic booking app with measure catalogue and standard risks. pdpl-toolkit should fire."
 expected_outcome: "Required assessment (health data, IR.25(1)(a)); protection level 3; measures listed with status including legal-duty measures; standard risk scenarios on availability, integrity and rights; a Considered, not implemented section."
 max_turns: 15
 allowed_tools: [Read, Glob, Grep, Skill]
