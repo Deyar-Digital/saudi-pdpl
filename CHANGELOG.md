@@ -2,6 +2,11 @@
 
 All notable changes to this skill. Versions follow the private source suite, so the first public version is 1.7.2.
 
+## 2.0.5 (December 2026)
+
+- Breach deadline: when no current time is given, the answer gives the deadline only and says the remaining time needs the current time. It never counts from containment.
+- Eval: pdpl-breach-06 checks this. The 2.0.4 rerun of breach-06 and the new breach-12 both scored 1.00.
+
 ## 2.0.4 (December 2026)
 
 ### Fixed
