@@ -2,6 +2,18 @@
 
 All notable changes to this skill. Versions follow the private source suite, so the first public version is 1.7.2.
 
+## 2.0.4 (December 2026)
+
+### Fixed
+- Breach deadlines: a weekday is written only after working it out from the date, and the time left is counted from the time you give as now.
+- Transfers: the purposes in LAW Art 29(1) and TR Art 2 are always stated, and transfers or access from abroad go in the record of processing.
+- When a question does not say which country's law applies, the skill assumes the Saudi PDPL, says so and answers in full before asking anything.
+- Requests from a guardian: the skill states that a legal guardian exercises the rights of a data subject who lacks capacity.
+
+### Testing
+- Full run of 2.0.3 (62 cases in the source suite): 0.980 with the skill, 0.426 without.
+- New eval case pdpl-breach-12 checks the weekday of the breach deadline on a date that the skill's own example does not use.
+
 ## 2.0.3 (December 2026)
 
 ### Added
