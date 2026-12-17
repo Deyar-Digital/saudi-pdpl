@@ -2,10 +2,18 @@
 
 All notable changes to this skill. Versions follow the private source suite, so the first public version is 1.7.2.
 
+## 2.0.6 (December 2026)
+
+- Holdout run of new cases found gaps; fixed in the skill's fixed rules: explicit consent for sensitive and credit data and automated decisions; ID document copies; advertising versus direct marketing; keeping the record of processing; processor contract points written out; breach notice contents by letter; replies to data subjects in Arabic and English.
+- Holdout result before the fixes: mean 0.871 with the skill, 0.176 without.
+- Advertising rule: the Law's prior consent (Art. 25) applies to existing customers too; the Regulation's narrower wording is shown beside it.
+- Independent measure: a second holdout set of new cases (`pdpl-y-*` and private NDI cases), written after the fixes and run once without tuning: 12 of 25 at full score; mean 0.878 with the skill, 0.241 without. Its gaps are left for the next version so the set stays a clean measure.
+
 ## 2.0.5 (December 2026)
 
 - Breach deadline: when no current time is given, the answer gives the deadline only and says the remaining time needs the current time. It never counts from containment.
 - Eval: pdpl-breach-06 checks this. The 2.0.4 rerun of breach-06 and the new breach-12 both scored 1.00.
+- Eval: 22 new holdout cases (`pdpl-x-*`) with facts and dates the skill has not seen; the earlier cases stay as the regression set.
 
 ## 2.0.4 (December 2026)
 
