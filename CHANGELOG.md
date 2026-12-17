@@ -2,6 +2,11 @@
 
 All notable changes to this skill. Versions follow the private source suite, so the first public version is 1.7.2.
 
+## 2.0.7 (December 2026)
+
+- General rules from the second holdout: legal basis questions (legitimate interest) with no country named; replies, notices and article contents written out in the answer; CCTV; retention schedules (the PDPL sets no periods); third-party data conditions; documenting every breach.
+- Independent measure: a third holdout set of new cases (`pdpl-z-*` and private NDI cases), written after the fixes and run once without tuning: 14 of 25 at full score; mean 0.914 with the skill, 0.219 without. Earlier holdouts on earlier versions: 12 of 25 (0.871) and 12 of 25 (0.878).
+
 ## 2.0.6 (December 2026)
 
 - Holdout run of new cases found gaps; fixed in the skill's fixed rules: explicit consent for sensitive and credit data and automated decisions; ID document copies; advertising versus direct marketing; keeping the record of processing; processor contract points written out; breach notice contents by letter; replies to data subjects in Arabic and English.
