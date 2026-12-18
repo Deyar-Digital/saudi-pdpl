@@ -2,6 +2,16 @@
 
 All notable changes to this skill. Versions follow the private source suite, so the first public version is 1.7.2.
 
+## 2.0.10 (December 2026)
+
+- Shorter answers to simple questions (about 250 words, more on request), while replies to data subjects stay in Arabic and English.
+- A relative, ex-spouse or caller asking for someone's data is treated as a disclosure question, not a rights request.
+- The helper skill also starts on questions about backups or company systems in a data centre abroad.
+- Replies and notices to data subjects, and the lists the texts require, are always written in full, even in short answers.
+- Cameras in toilets or changing rooms are called out as not proportionate; using data for a new purpose and access replies are covered.
+- Independent measure: a sixth holdout set of new cases (`pdpl-u-*`), run once without tuning: 14 of 25 at full score; mean 0.842 with the skills, 0.257 without. The skills started in every case. A conflict it found between short answers and written replies was fixed before release.
+- Full regression run before release (all cases, three runs each): mean 0.956 with the skills, 0.267 without; the original cases 0.994, no regression. Known issue: answers on transfers and breaches can still be long.
+
 ## 2.0.9 (December 2026)
 
 - New helper skill `privacy-intake`: sends general personal data questions that name no law (vendor checks, someone asking for another person's data, exposed data, app bugs) to the toolkit, which answers under the Saudi PDPL. Install it next to `pdpl-toolkit`.

@@ -1,9 +1,9 @@
 ---
 name: privacy-intake
-description: "Personal data questions that name no law (أسئلة البيانات الشخصية بدون ذكر نظام): due diligence on a vendor or SaaS supplier that will process our customers' personal data; someone asking for another person's data (an ex-husband, a relative, a caller wants a customer's address or phone); exposed or leaked data, an app or API bug showing other users' data, data offered for sale; legitimate interest, cookies, retention periods, consent forms, anonymised data, monitoring staff. Starts the Saudi PDPL toolkit, which answers under the Saudi law. Not for questions that name the GDPR or another foreign law, NDI scores, or vendor cyber risk tiering. طرف يطلب بيانات عميل، بيانات مكشوفة أو مسربة، تقييم مورد يعالج بيانات العملاء، المصلحة المشروعة"
+description: "Personal data questions that name no law (أسئلة البيانات الشخصية بدون ذكر نظام): due diligence on a vendor or SaaS supplier that will process our customers' personal data; someone asking for another person's data (an ex-husband, a relative, a caller wants a customer's address or phone); exposed or leaked data, an app or API bug showing other users' data, data offered for sale; offsite backups or company systems in a data centre in Europe or elsewhere abroad, which nearly always hold personal data; whether we need a data protection officer, legitimate interest, cookies, retention periods, consent forms, anonymised data, monitoring staff. Starts the Saudi PDPL toolkit, which answers under the Saudi law. Not for questions that name the GDPR or another foreign law, purely technical backup or hosting set-up with no people's data, NDI scores, or vendor cyber risk tiering. طرف يطلب بيانات عميل، بيانات مكشوفة أو مسربة، تقييم مورد يعالج بيانات العملاء، المصلحة المشروعة"
 metadata:
   last_verified: "2026-12-18"
-  version: "2.0.9"
+  version: "2.0.10"
 ---
 
 # Privacy intake
