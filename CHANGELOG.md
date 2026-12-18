@@ -2,6 +2,11 @@
 
 All notable changes to this skill. Versions follow the private source suite, so the first public version is 1.7.2.
 
+## 2.0.8 (December 2026)
+
+- General rules from the third holdout: legal basis questions with no law named are answered under the Saudi PDPL; extra notice and proportionality for monitoring, new technology, automated decisions and people lacking capacity; guardians for children in every mode; shorter answers when no impact assessment is needed; privacy notices in Arabic and English.
+- Independent measure: a fourth holdout set of new cases (`pdpl-w-*` and private NDI cases), written after the fixes and run once without tuning: 10 of 25 at full score; mean 0.844 with the skill, 0.169 without. This set asks general privacy questions with no Saudi context, where the skill did not always start; that gap is the target of the next version.
+
 ## 2.0.7 (December 2026)
 
 - General rules from the second holdout: legal basis questions (legitimate interest) with no country named; replies, notices and article contents written out in the answer; CCTV; retention schedules (the PDPL sets no periods); third-party data conditions; documenting every breach.

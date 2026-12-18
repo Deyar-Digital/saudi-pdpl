@@ -1,6 +1,6 @@
 {
   "name": "saudi-pdpl",
-  "version": "2.0.7",
+  "version": "2.0.8",
   "description": "Saudi Personal Data Protection Law (PDPL) skill with six modes: records, impact assessment, breach, transfers, data subject requests and programme work, with article citations. Drafts for review by a qualified person; not affiliated with SDAIA.",
   "author": {
     "name": "Deyar Digital",
