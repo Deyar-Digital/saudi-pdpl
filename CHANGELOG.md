@@ -2,6 +2,13 @@
 
 All notable changes to this skill. Versions follow the private source suite, so the first public version is 1.7.2.
 
+## 2.0.9 (December 2026)
+
+- New helper skill `privacy-intake`: sends general personal data questions that name no law (vendor checks, someone asking for another person's data, exposed data, app bugs) to the toolkit, which answers under the Saudi PDPL. Install it next to `pdpl-toolkit`.
+- Adults lacking capacity (dementia, severe mental illness, coma) are covered like children: the guardian acts for them, and a family tie alone does not prove guardianship.
+- Shorter answers for yes/no and small-business questions; a risk, measure and residual-risk table whenever an impact assessment is required; data protection officer answers list the duties.
+- Independent measure: a fifth holdout set of new cases (`pdpl-v-*` and private NDI cases), about half with no law named, run once without tuning: 14 of 25 at full score; mean 0.869 with the skills, 0.174 without. A repeat run gave 0.906, so differences under about 0.04 are noise. The helper skill fixed the general questions the fourth set missed (13 of 22 at full score, up from 8).
+
 ## 2.0.8 (December 2026)
 
 - General rules from the third holdout: legal basis questions with no law named are answered under the Saudi PDPL; extra notice and proportionality for monitoring, new technology, automated decisions and people lacking capacity; guardians for children in every mode; shorter answers when no impact assessment is needed; privacy notices in Arabic and English.

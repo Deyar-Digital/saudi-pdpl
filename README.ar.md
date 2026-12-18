@@ -21,7 +21,7 @@
 
 ## التثبيت
 
-المهارة هي المجلد `skills/pdpl-toolkit/`، وفيه ملاحظات المنهجية الخاصة بها، فانسخ المجلد كاملًا.
+المهارة هي المجلد `skills/pdpl-toolkit/`، وفيه ملاحظات المنهجية الخاصة بها، فانسخ المجلد كاملًا. وانسخ معه المجلد `skills/privacy-intake/`، وهو مساعد صغير يوجّه أسئلة البيانات الشخصية العامة التي لا تذكر نظامًا إلى المهارة.
 
 ```
 git clone https://github.com/Deyar-Digital/saudi-pdpl.git
@@ -31,11 +31,11 @@ git clone https://github.com/Deyar-Digital/saudi-pdpl.git
 |---|---|---|
 | Claude Code | `~/.claude/skills/` أو `.claude/skills/` في المشروع | `/plugin marketplace add Deyar-Digital/saudi-pdpl` ثم `/plugin install saudi-pdpl@deyar-digital` |
 | Codex (أوبن إيه آي) | `~/.agents/skills/` أو `.agents/skills/` في المشروع | |
-| Gemini CLI (جوجل) | `~/.gemini/skills/` أو `.gemini/skills/` في المشروع | `gemini skills install https://github.com/Deyar-Digital/saudi-pdpl.git --path skills/pdpl-toolkit` |
+| Gemini CLI (جوجل) | `~/.gemini/skills/` أو `.gemini/skills/` في المشروع | `gemini skills install https://github.com/Deyar-Digital/saudi-pdpl.git --path skills/pdpl-toolkit` (وكرّر مع `--path skills/privacy-intake`) |
 | GitHub Copilot | `~/.copilot/skills/` أو `.github/skills/` في المشروع | |
 | Cursor | `.cursor/skills/` في المشروع | |
 
-مثال: `cp -r saudi-pdpl/skills/pdpl-toolkit ~/.agents/skills/`. أعد تشغيل الأداة وتأكد أنها تعرض المهارة. المسارات قد تتغير بين إصدارات الأدوات، فارجع إلى وثائق أداتك. والأدوات التي تقرأ ملف `AGENTS.md` تأخذ القواعد المكتوبة فيه.
+مثال: `cp -r saudi-pdpl/skills/pdpl-toolkit saudi-pdpl/skills/privacy-intake ~/.agents/skills/`. أعد تشغيل الأداة وتأكد أنها تعرض المهارة. المسارات قد تتغير بين إصدارات الأدوات، فارجع إلى وثائق أداتك. والأدوات التي تقرأ ملف `AGENTS.md` تأخذ القواعد المكتوبة فيه.
 
 تطبيقات الدردشة التي لا تحمّل مجلدات المهارات (كالدردشة العادية على الويب) لا تستطيع استخدامها بهذه الطريقة.
 
@@ -59,6 +59,7 @@ git clone https://github.com/Deyar-Digital/saudi-pdpl.git
 
 ## محتوى المستودع
 
+- `skills/privacy-intake/`: المساعد الذي يوجّه أسئلة البيانات الشخصية العامة إلى المهارة.
 - `skills/pdpl-toolkit/`: المهارة، ولكل وضع ملفه في مجلد `references/`، وملاحظات المنهجية في `knowledge/`.
 - `AGENTS.md`: تعليمات لأدوات الوكلاء التي تقرؤه.
 - `skills/pdpl-toolkit/knowledge/pdpl-method/`: ملاحظات المنهجية التي تقرؤها المهارة، ومنها جدول ربط مواد النظام باللائحة، وقوائم التدابير والمخاطر، وورقة عمل النقل، ودليل طلبات أصحاب البيانات.

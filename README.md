@@ -8,7 +8,7 @@ Drafts for review by a qualified person. Not legal advice. Not affiliated with S
 
 ## Modes
 
-One skill, `pdpl-toolkit`, with six modes. You do not pick the mode; describe the situation and the skill picks it.
+One skill, `pdpl-toolkit`, with six modes, plus a small helper, `privacy-intake`, that sends general personal data questions with no law named to the toolkit. You do not pick the mode; describe the situation and the skill picks it.
 
 | Mode | Use it for |
 |---|---|
@@ -21,7 +21,7 @@ One skill, `pdpl-toolkit`, with six modes. You do not pick the mode; describe th
 
 ## Install
 
-The skill is the folder `skills/pdpl-toolkit/`. It carries its own method notes, so copy the whole folder.
+The skill is the folder `skills/pdpl-toolkit/`. It carries its own method notes, so copy the whole folder. Copy `skills/privacy-intake/` next to it so that general questions with no law named also reach the toolkit.
 
 ```
 git clone https://github.com/Deyar-Digital/saudi-pdpl.git
@@ -31,11 +31,11 @@ git clone https://github.com/Deyar-Digital/saudi-pdpl.git
 |---|---|---|
 | Claude Code | `~/.claude/skills/` or the project's `.claude/skills/` | `/plugin marketplace add Deyar-Digital/saudi-pdpl` then `/plugin install saudi-pdpl@deyar-digital` |
 | Codex (OpenAI) | `~/.agents/skills/` or the project's `.agents/skills/` | |
-| Gemini CLI (Google) | `~/.gemini/skills/` or the project's `.gemini/skills/` | `gemini skills install https://github.com/Deyar-Digital/saudi-pdpl.git --path skills/pdpl-toolkit` |
+| Gemini CLI (Google) | `~/.gemini/skills/` or the project's `.gemini/skills/` | `gemini skills install https://github.com/Deyar-Digital/saudi-pdpl.git --path skills/pdpl-toolkit` (repeat with `--path skills/privacy-intake`) |
 | GitHub Copilot | `~/.copilot/skills/` or the project's `.github/skills/` | |
 | Cursor | the project's `.cursor/skills/` | |
 
-For example: `cp -r saudi-pdpl/skills/pdpl-toolkit ~/.agents/skills/`. Restart the tool, then check that it lists the skill. Each tool's documentation has the current paths; they change between releases. Tools that read `AGENTS.md` also get the rules in this repository's `AGENTS.md`.
+For example: `cp -r saudi-pdpl/skills/pdpl-toolkit saudi-pdpl/skills/privacy-intake ~/.agents/skills/`. Restart the tool, then check that it lists the skill. Each tool's documentation has the current paths; they change between releases. Tools that read `AGENTS.md` also get the rules in this repository's `AGENTS.md`.
 
 Chat apps that do not load skill folders (a plain web chat, for example) cannot use it this way.
 
@@ -59,6 +59,7 @@ State the facts that change the answer: public or private entity, the kind of da
 
 ## What is in this repository
 
+- `skills/privacy-intake/`: the helper that routes general personal data questions to the toolkit.
 - `skills/pdpl-toolkit/`: the skill; each mode has its own file under `references/`, and the method notes are under `knowledge/`.
 - `skills/pdpl-toolkit/knowledge/pdpl-method/`: the method notes the skills read, including a Law-to-regulation crosswalk, catalogues of measures and risks, the transfer worksheet and the data subject request guide.
 - `skills/pdpl-toolkit/knowledge/official-texts/`: the Law, the Implementing Regulation and the Transfer Regulation in English and Arabic, converted from SDAIA's PDFs (the PDFs prevail).

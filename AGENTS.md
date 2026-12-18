@@ -4,7 +4,7 @@ Instructions for any AI agent working with this repository (Claude Code, Codex, 
 
 ## What this repository is
 
-One agent skill for Saudi Arabia's Personal Data Protection Law (PDPL), in the open Agent Skills format: `skills/pdpl-toolkit/`. The folder is self-contained: `SKILL.md`, one file per mode under `references/`, and the method notes under `knowledge/`. Copy the whole folder, not `SKILL.md` alone.
+One agent skill for Saudi Arabia's Personal Data Protection Law (PDPL), in the open Agent Skills format: `skills/pdpl-toolkit/`, with a small routing helper in `skills/privacy-intake/`. The folder is self-contained: `SKILL.md`, one file per mode under `references/`, and the method notes under `knowledge/`. Copy the whole folder, not `SKILL.md` alone.
 
 ## When a user asks a Saudi PDPL question
 
